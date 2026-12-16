@@ -1,0 +1,12 @@
+courier,read_status,inside_dhaka_bdt_1kg,dhaka_suburbs_bdt_1kg,outside_dhaka_bdt_1kg,outside_dhaka_remote_bdt_1kg,vat,cod_charge,extra_kg_charge,heavier_bands,return_charge,delivery_time_outside_dhaka,source_url,read_on,read_via
+Paperfly,readable,70,100,130,,included,1% of the amount collected,৳20 per extra kg (৳25 sub-area),,No extra return charge (delivery attempt charged); exchange +50%,48–72 hours,https://paperfly.com.bd/pricing,2026-12-16,plain fetch
+Steadfast,readable,75,105,135,,excluded,"1% cash handling & risk management charge, after deducting the delivery charge",Not published (charge may change with parcel size),,Pages disagree: terms say no charge for return parcels; business page says return charges apply separately,Next day (page tagline: 'tomorrow everywhere else'),https://steadfast.com.bd/pricing,2026-12-16,plain fetch
+Pathao Courier,readable,70,100,130,,excluded,1% (rate tables and help article); the courier page FAQ says 0.5% within Dhaka Metropolitan City and 1% outside,৳15 (same city) / ৳25 (elsewhere) per kg above 2 kg,1–2 kg: ৳90 same city / ৳130 suburbs / ৳170 outside Dhaka,50% of the delivery charge; none within Dhaka metro,72 hours,https://pathao.com/courier/,2026-12-16,plain fetch
+eCourier,readable,80,,130,160,not stated,Inside Dhaka 1% (min ৳10); outside 2% (min ৳20),৳30 per extra kg,,Not stated,3–4 days (district towns); 5–7 days (thana/union),https://ecourier.com.bd/pricing-information/,2026-12-16,plain fetch
+Carrybee,readable,70,100,125,,not stated,Not stated,Not stated,,FAQ: reverse pickup charges may apply (no rate),Not stated,https://carrybee.com/calculator,2026-12-16,plain fetch
+Bahok Courier,readable,70,100,130,,not stated,0% inside Dhaka; 1% sub-urban and outside Dhaka,Not stated,,Listed as 0%,Tries to deliver within 48 hours (page),https://bahokcourier.com/,2026-12-16,plain fetch
+RedX,readable,65,90,120,,not stated,0% inside Dhaka; 1% Dhaka suburb and outside Dhaka,"৳15 inside Dhaka and suburbs / ৳30 outside (from its 1, 2 and 3 kg columns)",2 kg: ৳80 inside Dhaka / ৳105 suburbs / ৳150 outside; 3 kg: ৳95 / ৳120 / ৳180,Not stated,Not stated,https://redx.com.bd/coverage-area/,2026-12-17,browser
+Delivery Tiger,error,,,,,,,,,,,https://deliverytiger.com.bd/,2026-12-16,
+eDesh,error,,,,,,,,,,,https://edesh.com.bd/,2026-12-16,
+Sundarban Courier,not_comparable,,,,,,,,,,,https://sundarban.com.bd/,2026-12-16,
+SA Paribahan,not_comparable,,,,,,,,,,,https://saparibahan.com/,2026-12-16,

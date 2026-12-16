@@ -1,0 +1,23 @@
+shop,category,read_status,inside_dhaka_bdt,outside_dhaka_bdt,free_delivery_threshold_bdt,delivery_time,source_url,fetched_at
+Rokomari,books & general,readable,from 50,from 52,,"in stock: Dhaka by the 2nd working day, outside Dhaka 2nd–3rd working day; not in stock: Dhaka 2–3, outside 3–5 working days",https://www.rokomari.com/faq,2026-12-16
+Apple Gadgets,phones & gadgets,readable,60,up to 220,,Dhaka accessories COD orders within 72 hours,https://www.applegadgetsbd.com/page/delivery-terms-and-conditions,2026-12-16
+Star Tech,computers & electronics,readable,,,,1 to 3 days or more,https://www.startech.com.bd/online-delivery,2026-12-16
+Yellow,fashion,readable,free,free,all orders 0,5–8 business days anywhere in Bangladesh; 8–10 during sale campaigns,https://yellowclothing.net/pages/delivery-information,2026-12-16
+Ecstasy,fashion,readable,,,,"Inside Dhaka 2–3 days, outside Dhaka 3–5 days",https://ecstasybd.com/?page=shipping-and-exchange-policy,2026-12-16
+Bata Bangladesh,footwear,readable,,,,"3 to 5 working days inside Dhaka Metropolitan City, 7 to 10 working days outside Dhaka",https://www.batabd.com/policies/shipping-policy,2026-12-16
+Infinity Mega Mall,fashion,readable,,,above 2000,,https://www.infinitymegamall.com/page/DELIVERY-RETURN-EXCHANGE--CANCELLATION-POLICY,2026-12-16
+Pickaboo,phones & electronics,readable,,,,,https://www.pickaboo.com/details/terms-and-conditions,2026-12-16
+Fabrilife,fashion,readable,,,,,https://fabrilife.com/terms,2026-12-16
+Chaldal,grocery,readable,59 (figure in the site header; conditions not stated),,,,https://chaldal.com/t/Grocery/Help,2026-12-16
+Daraz,marketplace,unreadable_js,,,,,https://www.daraz.com.bd/wow/i/bd/help-pages/shipping-delivery,2026-12-16
+Aarong,fashion & crafts,unreadable_js,,,,,https://www.aarong.com/bgd/shipping-delivery,2026-12-16
+Shajgoj,beauty,unreadable_js,,,,,https://www.shajgoj.com/page/faq,2026-12-16
+Othoba,marketplace,unreadable_js,,,,,https://othoba.com/,2026-12-16
+Arogga,pharmacy,unreadable_js,,,,,https://www.arogga.com/page/faqs,2026-12-16
+Apex,footwear,unreadable_js,,,,,https://www.apex4u.com/page/shipping-delivery,2026-12-16
+Ryans,computers & electronics,blocked,,,,,https://www.ryans.com/,2026-12-16
+Techland,computers & electronics,blocked,,,,,https://www.techlandbd.com/,2026-12-16
+Walton Plaza,electronics,blocked,,,,,https://www.waltonplaza.com.bd/,2026-12-16
+Shwapno,grocery,blocked,,,,,https://www.shwapno.com/ShippingInfo,2026-12-16
+Wafilife,books,blocked,,,,,https://www.wafilife.com/,2026-12-16
+Boibazar,books,error,,,,,https://www.boibazar.com/shipping/order,2026-12-16
